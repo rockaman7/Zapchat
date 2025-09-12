@@ -1,0 +1,81 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# --- Custom ignores for ZapChat ---
+# Firebase/Google service files
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+serviceAccountKey.json
+
+
+# Cloudinary / Environment config
+.env
+.env.*
+*.secret
+*.key
+*.pem
+*.p12
+*.jks
+credentials.json
+credentials.yaml
+
+
+# Keystores and signing files
+*.keystore
+android/key.properties
+ios/Runner/keys/
+ios/Runner/Signing/
+
+# Firebase and API secrets
+lib/api/service_account.json
+lib/api/notification_access_token.dart
+lib/api/cloudinary_service.dart 
+
+# Backup or temp files
+*.bak
+*.tmp
+
+Thumbs.db

@@ -1,0 +1,22 @@
+{
+    "flutter": {
+        "platforms": {
+            "android": {
+                "default": {
+                    "projectId": "zapchat-01",
+                    "appId": "1:524029597172:android:5140cb326e8f0ed44ad5a1",
+                    "fileOutput": "android/app/google-services.json"
+                }
+            },
+            "dart": {
+                "lib/firebase_options.dart": {
+                    "projectId": "zapchat-01",
+                    "configurations": {
+                        "android": "1:524029597172:android:5140cb326e8f0ed44ad5a1",
+                        "ios": "1:524029597172:ios:d63c2795d1c57cbd4ad5a1"
+                    }
+                }
+            }
+        }
+    }
+}
